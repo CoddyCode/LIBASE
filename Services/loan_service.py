@@ -1,10 +1,10 @@
-from libase.Repositories.loan_repost import LoanRepository
-from libase.Models.loan import Loan
-from libase.Repositories.book_repost import BookRepository
-from libase.Repositories.member_repost import MemberRepository
+from Repositories.loan_repost import LoanRepository
+from Models.loan import Loan
+from Repositories.book_repost import BookRepository
+from Repositories.member_repost import MemberRepository
 from datetime import date, timedelta
 import uuid
-from libase.Services.setting_service import SettingService
+from Settings.setting_service import SettingService
 
 class LoanService:
 

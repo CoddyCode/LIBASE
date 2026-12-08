@@ -1,5 +1,5 @@
-from libase.Storage.json_storage import JSONStorage
-from libase.Models.user import User
+from Storage.json_storage import JSONStorage
+from Models.user import User
 
 class UserRepository:
 

@@ -1,5 +1,5 @@
-from libase.Storage.json_storage import JSONStorage
-from libase.Models.loan import Loan
+from Storage.json_storage import JSONStorage
+from Models.loan import Loan
 
 class LoanRepository:
 

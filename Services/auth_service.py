@@ -1,4 +1,4 @@
-from libase.Repositories.user_repost import UserRepository
+from Repositories.user_repost import UserRepository
 
 class AuthService:
 

@@ -1,5 +1,5 @@
-from libase.Repositories.member_repost import MemberRepository
-from libase.Models.member import Member
+from Repositories.member_repost import MemberRepository
+from Models.member import Member
 
 class MemberService:
 

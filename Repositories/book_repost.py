@@ -1,5 +1,5 @@
-from libase.Storage.json_storage import JSONStorage
-from libase.Models.book import Book
+from Storage.json_storage import JSONStorage
+from Models.book import Book
 
 class BookRepository:
 

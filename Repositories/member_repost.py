@@ -1,5 +1,5 @@
-from libase.Storage.json_storage import JSONStorage
-from libase.Models.member import Member
+from Storage.json_storage import JSONStorage
+from Models.member import Member
 
 class MemberRepository:
 

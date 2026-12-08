@@ -1,5 +1,5 @@
-from libase.Storage.json_storage import JSONStorage
-from libase.Models.setting import Setting
+from Storage.json_storage import JSONStorage
+from Settings.setting import Setting
 
 class SettingRepository:
 

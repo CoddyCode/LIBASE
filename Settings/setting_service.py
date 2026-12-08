@@ -1,5 +1,5 @@
-from libase.Repositories.setting_repost import SettingRepository
-from libase.Storage.json_storage import JSONStorage
+from Settings.setting_repost import SettingRepository
+from Storage.json_storage import JSONStorage
 
 
 class SettingService:

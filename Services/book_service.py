@@ -1,5 +1,5 @@
-from libase.Repositories.book_repost import BookRepository
-from libase.Models.book import Book
+from Repositories.book_repost import BookRepository
+from Models.book import Book
 
 class BookService:
 
