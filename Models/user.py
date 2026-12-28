@@ -1,15 +1,17 @@
 class User:
 
-    def __init__(self, user_id, username, role):
+    def __init__(self, user_id, username, role, password):
         self.user_id = user_id
         self.username = username
         self.role = role
+        self.password = password
 
     def to_dict(self):
         return {
             'user_id': self.user_id,
             'username': self.username,
-            'role': self.role
+            'role': self.role,
+            'password': self.password
         }
 
     @classmethod
@@ -17,5 +19,6 @@ class User:
         return cls(
             user_id=data['user_id'],
             username=data['username'],
-            role=data['role']
+            role=data['role'],
+            password=data['password']
         )

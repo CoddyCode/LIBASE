@@ -1,3 +1,7 @@
+import hashlib
+import os
+import hmac
+
 from Storage.json_storage import JSONStorage
 from Models.user import User
 
@@ -43,3 +47,12 @@ class UserRepository:
             if user["user_id"] == user_id:
                 users.pop(index)
         self.storage.save(users)
+
+    def password_hash(self, password):
+        salt = os.urandom(16)
+        password_hash = hashlib.pbkdf2_hmac('sha256', password.encode('utf-8'), salt, 600000)
+        return salt, password_hash
+
+    def verify_password(self, password, salt, stored_hash):
+        new_hash = hashlib.pbkdf2_hmac('sha256', password.encode('utf-8'), salt, 600000)
+        return hmac.compare_digest(new_hash, stored_hash)
