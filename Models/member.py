@@ -1,11 +1,13 @@
+from datetime import date
+
 class Member:
 
-    def __init__(self, member_id, name, email, phone, reg_date, is_active):
+    def __init__(self, member_id, name, email, phone, is_active, reg_date=None):
         self.member_id = member_id
         self.name = name
         self.email = email
         self.phone = phone
-        self.reg_date = reg_date
+        self.reg_date = reg_date or date.today()
         self.is_active = is_active
 
     def to_dict(self):

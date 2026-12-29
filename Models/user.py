@@ -23,11 +23,13 @@ class User:
 
     @classmethod
     def from_dict(cls, data):
-        return cls(
+        user = cls(
             user_id=data['user_id'],
             username=data['username'],
             role=data['role'],
-            password=data['password'],
-            salt=bytes.fromhex(data['salt']),
-            password_hash=bytes.fromhex(['password_hash'])
+            password=data['password']
         )
+        user.salt=bytes.fromhex(data['salt'])
+        user.password_hash=bytes.fromhex(data['password_hash'])
+
+        return user
